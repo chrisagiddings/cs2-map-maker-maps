@@ -49,3 +49,14 @@ GitHub's free LFS tier is 1 GB of storage and 1 GB of bandwidth per month; each 
 | [Chattanooga - 109bf4e](Chattanooga%20-%20109bf4e/) | 35.0456, -85.3097 | **610 m** | 63 m | ×1.00 | 51% | 485 m | [QA](Chattanooga%20-%20109bf4e/Chattanooga_qa.png) | 2026-09-05 |
 | [Chisinau - 44c129b](Chisinau%20-%2044c129b/) | 47.0105, 28.8638 | **410 m** | 38 m | ×1.00 | 64% | 210 m | [QA](Chisinau%20-%2044c129b/Chisinau_qa.png) | 2026-09-05 |
 <!-- maps:end -->
+
+## License and credits
+
+[Creative Commons Attribution 2.0 Generic](https://creativecommons.org/licenses/by/2.0/). Credit Giddy and link to this repo. The data the maps are made from has its own terms, listed in
+[LICENSE](LICENSE), so keep these credits when you share a map:
+
+- **Chattanooga:** elevation from USGS 3DEP, rivers from USGS NHDPlus HR.
+- **Chisinau:** produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018
+  provided under COPERNICUS by the European Union and ESA; all rights reserved. Rivers ©
+  [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), and from
+  [HydroRIVERS](https://www.hydrosheds.org/products/hydrorivers).
