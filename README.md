@@ -52,7 +52,7 @@ GitHub's free LFS tier is 1 GB of storage and 1 GB of bandwidth per month; each 
 
 ## License and credits
 
-[Creative Commons Attribution 2.0 Generic](https://creativecommons.org/licenses/by/2.0/). Credit Giddy and link to this repo. The data the maps are made from has its own terms, listed in
+[Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Credit Giddy and link to this repo. The data the maps are made from has its own terms, listed in
 [LICENSE](LICENSE), so keep these credits when you share a map:
 
 - **Chattanooga:** elevation from USGS 3DEP, rivers from USGS NHDPlus HR.
