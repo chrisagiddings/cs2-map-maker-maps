@@ -27,4 +27,4 @@
 - Built by [cs2-map-maker](https://github.com/chrisagiddings/cs2-map-maker) commit `c85848d` on 2026-09-05T18:18:55
 - Command: `python make_map.py --site chisinau`
 - Map hash `44c129b` (from centre, CRS, vertical and channel settings; see `Chisinau_manifest.json`)
-- Elevation: USGS 3DEP · Hydrography: USGS NHDPlus HR
+- Elevation: Copernicus GLO-30 · Hydrography: OpenStreetMap and HydroRIVERS. See [the credits](../README.md#license-and-credits)
